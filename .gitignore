@@ -1,0 +1,18 @@
+﻿# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Nested duplicate project folder
+/customer-churn-prediction/
+
+# Secrets and environment files
+.env
+.streamlit/secrets.toml
+
+# Editor settings
+.vscode/
