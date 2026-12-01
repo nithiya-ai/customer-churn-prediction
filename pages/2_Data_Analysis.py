@@ -6,7 +6,7 @@ import plotly.express as px
 st.title("Customer Data Analysis")
 
 # Load dataset
-df = pd.read_csv("data/telecom_churn.csv")
+df = pd.read_csv("dataset/telecom_churn.csv")
 
 # Churn Distribution
 st.subheader("1. Customer Churn Distribution")

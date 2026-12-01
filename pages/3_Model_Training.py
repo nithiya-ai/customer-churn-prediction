@@ -26,7 +26,7 @@ st.title("Machine Learning Model Training")
 st.write("Train and evaluate customer churn prediction models.")
 
 # Load dataset
-df = pd.read_csv("data/telecom_churn.csv")
+df = pd.read_csv("dataset/telecom_churn.csv")
 
 # Clean TotalCharges
 df["TotalCharges"] = pd.to_numeric(

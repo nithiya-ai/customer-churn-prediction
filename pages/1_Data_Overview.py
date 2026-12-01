@@ -5,7 +5,7 @@ import pandas as pd
 st.title("Customer Data Overview")
 
 # Load dataset
-df = pd.read_csv("data/telecom_churn.csv")
+df = pd.read_csv("dataset/telecom_churn.csv")
 
 # Calculate metrics
 total_customers = len(df)

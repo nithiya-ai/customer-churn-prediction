@@ -1,0 +1,5 @@
+Model,CV F1 Score,Accuracy,Precision,Recall,F1 Score,ROC-AUC,Best Parameters
+Random Forest,0.6376766266830114,0.7544357700496807,0.5256410256410257,0.767379679144385,0.6239130434782608,0.8420315688857888,"{'n_estimators': 300, 'min_samples_split': 2, 'min_samples_leaf': 4, 'max_depth': 15, 'class_weight': 'balanced'}"
+Logistic Regression,0.6286396910239346,0.7388218594748048,0.5051903114186851,0.7807486631016043,0.6134453781512605,0.8412333049161694,"{'classifier__solver': 'lbfgs', 'classifier__class_weight': 'balanced', 'classifier__C': 1}"
+Decision Tree,0.6065666348535332,0.7310149041873669,0.4957983193277311,0.7887700534759359,0.608875128998968,0.8278346121057119,"{'min_samples_split': 20, 'min_samples_leaf': 10, 'max_depth': 7, 'class_weight': 'balanced'}"
+XGBoost,0.5823570296172048,0.7977288857345636,0.6518771331058021,0.5106951871657754,0.5727136431784108,0.8462476426670801,"{'subsample': 0.8, 'n_estimators': 100, 'max_depth': 3, 'learning_rate': 0.05, 'colsample_bytree': 0.9}"

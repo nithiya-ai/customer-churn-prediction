@@ -1,4 +1,5 @@
-﻿# Virtual environments
+﻿
+# Virtual environments
 venv/
 .venv/
 
@@ -12,7 +13,25 @@ __pycache__/
 
 # Secrets and environment files
 .env
+.env.*
 .streamlit/secrets.toml
 
 # Editor settings
 .vscode/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+app_backup.py
+*.bak
+
+# Temporary files
+*.log
+.DS_Store
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
